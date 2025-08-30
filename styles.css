@@ -1,0 +1,73 @@
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/assets/fonts/Inter-VariableFont_slnt,wght.ttf');
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--grey-900);
+  color: var(--white);
+  font-size: 14px;
+}
+main {
+  margin-top: 50px;
+  padding: 20px 10px 10px;
+  background-color: var(--grey-800);
+  text-align: center;
+}
+.location {
+  color: var(--green);
+  font-size: 0.75rem;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+.tagline {
+  color: #d3d3d3;
+  font-size: 0.75rem;
+}
+a {
+  display: block;
+  text-decoration: none;
+  color: var(--white);
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: var(--grey-700);
+}
+a:hover {
+  color: var(--grey-900);
+  background-color: var(--green);
+  margin: 0;
+}
+ul {
+  display: grid;
+  grid-template-columns: 80%;
+  justify-content: center;
+  margin-top: 20px;
+  font-size: 0.75rem;
+}
+li {
+  list-style-type: none;
+  margin-bottom: 1rem;
+}
+img {
+  border-radius: 50%;
+  width: 25%;
+}
+@media (min-width: 375px) {
+  main {
+    margin: 50px auto;
+    width: 320px;
+  }
+}
